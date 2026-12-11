@@ -1,0 +1,2 @@
+(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[218],{5947:function(e,t,s){"use strict";s.r(t);var n=s(5380),u=s(974),i=s(5893);t.default=function(){return(0,i.jsxs)(n.Z,{children:[(0,i.jsx)(u.Z,{title:"404: Not found"}),(0,i.jsx)("h1",{children:"NOT FOUND"}),(0,i.jsx)("p",{children:"You just hit a route that doesn't exist... the sadness."})]})}}}]);
+//# sourceMappingURL=component---src-pages-404-tsx-da535b90f67a4f4f221e.js.map
